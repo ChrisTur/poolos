@@ -26,7 +26,7 @@
     "@prisma/adapter-neon": "^7.10.1",
     "@prisma/client": "^7.10.1",
     "@react-pdf/renderer": "^4.5.1",
-    "@stripe/react-stripe-js": "^6.6.0",
+    "@stripe/react-stripe-js": "^6.12.0",
     "@stripe/stripe-js": "^9.8.0",
     "@types/file-saver": "^2.0.7",
     "@upstash/ratelimit": "^2.0.8",
@@ -46,7 +46,7 @@
     "recharts": "^3.8.1",
     "resend": "^6.12.4",
     "server-only": "^0.0.1",
-    "stripe": "^22.2.1",
+    "stripe": "^22.6.2",
     "tailwind-merge": "^3.6.0"
   },
   "devDependencies": {
